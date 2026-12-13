@@ -1,0 +1,13 @@
+# Wallpaper Engine Workshop folder (431960 = its Steam app ID)
+workshop_dir: ~/.local/share/Steam/steamapps/workshop/content/431960
+
+# List of wallpapers already shown (created automatically)
+history_file: ~/.local/state/wallpaper-rotate/history.yaml
+
+# Types to display: scene, video, web
+types:
+  - scene
+  - video
+
+# Workshop IDs to never display (e.g. ["1234567890"])
+exclude: []

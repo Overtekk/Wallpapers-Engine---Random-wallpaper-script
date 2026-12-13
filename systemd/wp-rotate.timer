@@ -1,0 +1,11 @@
+[Unit]
+Description=Timer for Wallpaper Engine rotation
+
+[Timer]
+# Every 30 minutes
+OnCalendar=*:0/30
+OnStartupSec=15s
+Persistent=true
+
+[Install]
+WantedBy=timers.target

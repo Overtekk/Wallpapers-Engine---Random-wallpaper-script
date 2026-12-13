@@ -1,0 +1,6 @@
+[Unit]
+Description=Rotate Wallpaper Engine on all monitors
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/rotate_wallpaper.py
